@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART GUIDE - Путеводитель по искусству</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script src="slider.js" defer></script> <!-- подключаем js -->
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-top">
+            <a href="index.html" class="logo">ART GUIDE</a>
+
+            <nav class="navigation">
+                <a href="catalog.html">Выставки</a>
+                <a href="#">События</a>
+                <a href="#">Арт-пространства</a>
+                <a href="#">О проекте</a>
+            </nav>
+
+            <div class="header-actions">
+                <input class="search" type="search" placeholder="ПОИСК..." aria-label="Поиск по сайту">
+
+                <a href="account.html" class="profile-icon" aria-label="Личный кабинет">
+                    <img src="images/lichkab.svg" alt="">
+                </a>
+            </div>
+        </div>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <button class="arrow" aria-label="Предыдущая выставка"><img src="images/strelka-l.svg" alt=""></button>
+
+            <div class="hero-image">
+                <img src="images/hero.jpg" alt="Современная художественная выставка">
+            </div>
+
+            <div class="hero-info">
+                <p class="hero-label">ВЫСТАВКИ НЕДЕЛИ</p>
+                <h1>Хрустальные сапоги</h1>
+                <p class="hero-author">Иван Горшков</p>
+                <a href="#" class="hero-button">Подробнее</a>
+                    <div class="hero-dots" role="group" aria-label="Навигация по слайдам"></div>
+            </div>
+
+            <button class="arrow" aria-label="Следующая выставка"><img src="images/strelka-pr.svg" alt=""></button>
+
+        </section>
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- POPULAR EXHIBITIONS -->
+        <section class="content-section">
+
+            <h2>Популярные выставки</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <img src="images/exhibition-1.png" alt="Световая инсталляция в галерее">
+                    <div class="card-info">
+                        <h3>«Свет между нами»</h3>
+                        <div class="card-details">
+                            <span>05.10 – 22.11.2026</span>
+                            <span>Эрарта</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/exhibition-2.png" alt="Современная скульптура">
+                    <div class="card-info">
+                        <h3>«Форма присутствия»</h3>
+                        <div class="card-details">
+                            <span>01.10 – 20.12.2026</span>
+                            <span>Манеж</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/exhibition-3.png" alt="Инсталляция с тканью">
+                    <div class="card-info">
+                        <h3>«Тихая архитектура»</h3>
+                        <div class="card-details">
+                            <span>12.09 – 15.12.2026</span>
+                            <span>Севкабель Порт</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/exhibition-4.png" alt="Выставка цифрового искусства">
+                    <div class="card-info">
+                        <h3>«Город в отражениях»</h3>
+                        <div class="card-details">
+                            <span>20.10 – 30.11.2026</span>
+                            <span>Новая Голландия</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- UPCOMING EVENTS -->
+        <section class="content-section">
+
+            <h2>Ближайшие события</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <img src="images/event-1.png" alt="Кинопоказ в галерее">
+                    <div class="card-info">
+                        <h3>Кинопоказ «Искусство видеть»</h3>
+                        <div class="card-details">
+                            <span>28.10.2026</span>
+                            <span>Севкабель Порт</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event-2.png" alt="Выставка и арт-пространство">
+                    <div class="card-info">
+                        <h3>«Архив будущего» — выставка и открытая лекция</h3>
+                        <div class="card-details">
+                            <span>30.10.2026</span>
+                            <span>Эрарта</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event-3.png" alt="Творческая встреча">
+                    <div class="card-info">
+                        <h3>Искусство создавать — творческая встреча</h3>
+                        <div class="card-details">
+                            <span>05.11.2026</span>
+                            <span>Anna Nova Gallery</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/event-4.png" alt="Вечернее мероприятие в галерее">
+                    <div class="card-info">
+                        <h3>Ночь современного искусства — вечерний арт-маршрут</h3>
+                        <div class="card-details">
+                            <span>14.11.2026</span>
+                            <span>Севкабель Порт</span>
+                            <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-links">
+            <a href="#">Контакты</a>
+            <a href="#">Почта</a>
+            <a href="#">Соцсети</a>
+        </div>
+
+        <p class="copyright">designed by Milana Aliyeva ©</p>
+
+    </footer>
+
+</body>
+</html>

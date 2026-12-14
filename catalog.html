@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART GUIDE — Каталог выставок</title>
+    <link rel="stylesheet" href="catalog.css">
+    <style>.exhibition-card[hidden] { display: none !important; }</style>
+</head>
+<body>
+<script src="filter.js" defer></script> <!-- подключаем js -->
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">ART GUIDE</a>
+            <nav class="navigation" aria-label="Основная навигация">
+                <a href="catalog.html">Выставки</a>
+                <a href="#">События</a>
+                <a href="#">Арт-пространства</a>
+                <a href="#">О проекте</a>
+            </nav>
+            <div class="header-actions">
+                <input class="search" id="catalog-search" type="search" placeholder="ПОИСК..." aria-label="Поиск по названию или площадке">
+                <a href="account.html" class="profile-icon" aria-label="Личный кабинет">
+                    <img src="images/lichkab.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <h1 class="page-title">Каталог выставок</h1>
+
+        <div class="catalog-layout">
+            <aside class="filters" aria-label="Фильтры выставок">
+                <form id="exhibition-filter">
+                    <fieldset class="filter-group date-filter">
+                        <legend>Дата</legend>
+                        <div class="date-fields">
+                            <input id="date-from" type="text" placeholder="..." aria-label="Дата начала" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+                            <input id="date-to" type="text" placeholder="..." aria-label="Дата окончания" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="filter-group">
+                        <legend>Направление</legend>
+                        <label><input type="checkbox" name="direction" value="contemporary"> Современное искусство</label>
+                        <label><input type="checkbox" name="direction" value="installation"> Инсталляция</label>
+                        <label><input type="checkbox" name="direction" value="photography"> Фотография</label>
+                        <label><input type="checkbox" name="direction" value="digital"> Цифровое искусство</label>
+                    </fieldset>
+
+                    <fieldset class="filter-group">
+                        <legend>Район</legend>
+                        <label><input type="checkbox" name="district" value="central"> Центральный</label>
+                        <label><input type="checkbox" name="district" value="petrogradsky"> Петроградский</label>
+                        <label><input type="checkbox" name="district" value="vasileostrovsky"> Василеостровский</label>
+                        <label><input type="checkbox" name="district" value="moskovsky"> Московский</label>
+                    </fieldset>
+
+                    <fieldset class="filter-group">
+                        <legend>Стоимость</legend>
+                        <label><input type="checkbox" name="price" value="free"> Бесплатно</label>
+                        <label><input type="checkbox" name="price" value="under500"> До 500 ₽</label>
+                        <label><input type="checkbox" name="price" value="500to1000"> 500–1000 ₽</label>
+                        <label><input type="checkbox" name="price" value="over1000"> От 1000 ₽</label>
+                    </fieldset>
+
+                    <button class="apply-button" type="submit">Применить</button>
+                </form>
+            </aside>
+
+            <section class="exhibitions" aria-labelledby="exhibitions-title">
+                <h2 id="exhibitions-title">Выставки</h2>
+                <p id="filter-status" role="status" aria-live="polite" hidden></p>
+                <div class="exhibitions-grid">
+                    <article class="exhibition-card"
+                        data-start="2026-11-15" data-end="2027-01-15"
+                        data-direction="installation contemporary"
+                        data-district="vasileostrovsky" data-price="500to1000">
+                        <img class="card-image" src="images/exhibition-3.png" alt="Инсталляция с тканью">
+                        <div class="card-info">
+                            <h3>«Тихая архитектура»</h3>
+                            <div class="card-details">
+                                <span>15.11.2026 – 15.01.2027</span>
+                                <span>Севкабель Порт</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="exhibition-card"
+                        data-start="2026-11-20" data-end="2027-02-10"
+                        data-direction="digital photography"
+                        data-district="central" data-price="free">
+                        <img class="card-image" src="images/exhibition-4.png" alt="Выставка цифрового искусства">
+                        <div class="card-info">
+                            <h3>«Город в отражениях»</h3>
+                            <div class="card-details">
+                                <span>20.11.2026 – 10.02.2027</span>
+                                <span>Новая Голландия</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="exhibition-card"
+                        data-start="2026-12-01" data-end="2027-03-20"
+                        data-direction="contemporary installation"
+                        data-district="central" data-price="over1000">
+                        <img class="card-image" src="images/exhibition-2.png" alt="Современная скульптура">
+                        <div class="card-info">
+                            <h3>«Форма присутствия»</h3>
+                            <div class="card-details">
+                                <span>01.12.2026 – 20.03.2027</span>
+                                <span>Манеж</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="exhibition-card"
+                        data-start="2026-11-25" data-end="2027-01-22"
+                        data-direction="installation contemporary"
+                        data-district="vasileostrovsky" data-price="500to1000">
+                        <img class="card-image" src="images/exhibition-1.png" alt="Световая инсталляция в галерее">
+                        <div class="card-info">
+                            <h3>«Свет между нами»</h3>
+                            <div class="card-details">
+                                <span>25.11.2026 – 22.01.2027</span>
+                                <span>Эрарта</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="exhibition-card"
+                        data-start="2026-12-10" data-end="2027-02-21"
+                        data-direction="photography contemporary"
+                        data-district="central" data-price="under500">
+                        <img class="card-image" src="images/event-2.png" alt="Выставочное пространство">
+                        <div class="card-info">
+                            <h3>«Мир не спит»</h3>
+                            <div class="card-details">
+                                <span>10.12.2026 – 21.02.2027</span>
+                                <span>Манеж</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="exhibition-card"
+                        data-start="2027-01-10" data-end="2027-03-30"
+                        data-direction="contemporary photography"
+                        data-district="petrogradsky" data-price="over1000">
+                        <img class="card-image" src="images/event-3.png" alt="Художественная выставка">
+                        <div class="card-info">
+                            <h3>«Тайны времени»</h3>
+                            <div class="card-details">
+                                <span>10.01.2027 – 30.03.2027</span>
+                                <span>Anna Nova Gallery</span>
+                                <img src="images/heart.svg" alt="Добавить в избранное" class="heart-icon">
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="#">Контакты</a>
+                <a href="#">Почта</a>
+                <a href="#">Соцсети</a>
+            </div>
+            <p class="copyright">designed by Milana Aliyeva ©</p>
+        </div>
+    </footer>
+
+</body>
+</html>
