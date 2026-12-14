@@ -9,7 +9,7 @@ ART GUIDE - веб-сайт, предназначенный для поиска 
 
 ## Ссылки
 
-- **Опубликованный сайт:** [ссылка на GitHub Pages]
+- **Опубликованный сайт:** [[ссылка на GitHub Pages](https://milanaaliyeva.github.io/WebDesign_AliyevaM/)]
 - **Проект в Figma:** [[ссылка на Figma](https://www.figma.com/design/yYl8rS2DvdIP8BD60QsZpw/WebDes_art-guide?node-id=94-30&t=ELTpL7K7b3AhwDgL-1)]
 - **Репозиторий GitHub:** [ссылка на репозиторий]
 
