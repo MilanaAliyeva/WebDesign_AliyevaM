@@ -37,7 +37,7 @@ body::before {
     inset: -8px;
     z-index: -1;
 
-    background-image: url("images/bg-lines.png");
+    background-image: url("../images/bg-lines.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -54,7 +54,7 @@ body::before {
     width: 100%;
     min-height: 690px;
     padding: 10px 4%;
-    background-image: url("images/header-bg.png");
+    background-image: url("../images/header-bg.png");
     background-size: cover;
     background-position: center;
 }
